@@ -1,0 +1,128 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap");
+
+@import "tailwindcss";
+
+@source '../views';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --font-sans: "Instrument Sans", sans-serif;
+    /* Light theme default colors */
+    /* Core Surfaces & Text */
+    --color-background: #f2f2f5;
+    --color-foreground: #0e0e10;
+    --color-muted-foreground: #52525b;
+
+    --color-card: #ffffff;
+    --color-card-foreground: #0e0e10;
+
+    --color-popover: #ffffff;
+    --color-popover-foreground: #0e0e10;
+
+    /* Primary Red Brand */
+    --color-primary: #dc2626;
+    --color-primary-hover: #b91c1c;
+    --color-primary-foreground: #ffffff;
+
+    /* Secondary & Muted Surfaces */
+    --color-secondary: #e6e6ec;
+    --color-secondary-foreground: #0e0e10;
+    --color-muted: #e8e8ee;
+
+    /* Borders, Inputs & Focus Rings */
+    --color-border: #d4d4dc;
+    --color-input: #ffffff;
+    --color-input-border: #c7c7d1;
+    --color-ring: #dc2626;
+
+    /* Chat Tokens */
+    --color-chat-outgoing: #dc2626;
+    --color-chat-outgoing-foreground: #ffffff;
+    --color-chat-incoming: #ffffff;
+    --color-chat-incoming-foreground: #0e0e10;
+    --color-chat-incoming-border: #d4d4dc;
+
+    /* Alerts: Success, Warning & Destructive */
+    --color-success: #15803d;
+    --color-success-bg: #dcfce7;
+    --color-success-border: #86efac;
+    --color-success-foreground: #14532d;
+
+    --color-warning: #b45309;
+    --color-warning-bg: #fef3c7;
+    --color-warning-border: #fcd34d;
+    --color-warning-foreground: #78350f;
+
+    --color-destructive: #b91c1c;
+    --color-destructive-bg: #fee2e2;
+    --color-destructive-border: #fca5a5;
+    --color-destructive-foreground: #7f1d1d;
+
+    /* Chart Tokens (Light Theme) */
+    --color-chart-1: #dc2626;
+    --color-chart-2: #0e0e10;
+    --color-chart-3: #e11d48;
+    --color-chart-4: #52525b;
+    --color-chart-5: #991b1b;
+}
+
+.dark {
+    /* Core Surfaces & Text (Dark Theme) */
+    ---color-background: #0e0e10;
+    --color-foreground: #f2f2f5;
+    --color-muted-foreground: #a1a1aa;
+
+    --color-card: #16161a;
+    --color-card-foreground: #f2f2f5;
+
+    --color-popover: #1c1c21;
+    --color-popover-foreground: #f2f2f5;
+
+    /* Primary Red Brand */
+    --color-primary: #ef4444;
+    --color-primary-hover: #dc2626;
+    --color-primary-foreground: #ffffff;
+
+    /* Secondary & Muted Surfaces */
+    --color-secondary: #1d1d22;
+    --color-secondary-foreground: #f2f2f5;
+    --color-muted: #18181d;
+
+    /* Borders, Inputs & Focus Rings */
+    --color-border: #27272e;
+    --color-input: #141418;
+    --color-input-border: #2e2e37;
+    --color-ring: #ef4444;
+
+    /* Chat Tokens */
+    --color-chat-outgoing: #b91c1c;
+    --color-chat-outgoing-foreground: #f2f2f5;
+    --color-chat-incoming: #1c1c21;
+    --color-chat-incoming-foreground: #f2f2f5;
+    --color-chat-incoming-border: #27272e;
+
+    /* Alerts: Success, Warning & Destructive */
+    --color-success: #4ade80;
+    --color-success-bg: #052e16;
+    --color-success-border: #166534;
+    --color-success-foreground: #bbf7d0;
+
+    --color-warning: #fbbf24;
+    --color-warning-bg: #291804;
+    --color-warning-border: #78350f;
+    --color-warning-foreground: #fde68a;
+
+    --color-destructive: #f87171;
+    --color-destructive-bg: #2a0a0d;
+    --color-destructive-border: #7f1d1d;
+    --color-destructive-foreground: #fecaca;
+
+    /* Chart Tokens (Dark Theme) */
+    --color-chart-1: #ef4444;
+    --color-chart-2: #f2f2f5;
+    --color-chart-3: #fb7185;
+    --color-chart-4: #a1a1aa;
+    --color-chart-5: #f87171;
+}
