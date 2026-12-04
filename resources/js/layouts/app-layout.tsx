@@ -1,4 +1,4 @@
-import { ReactNode } from "react";
+import { ReactNode } from 'react';
 
 interface AppLayoutProps {
     children: ReactNode;
@@ -7,7 +7,7 @@ interface AppLayoutProps {
 const AppLayout = ({ children }: AppLayoutProps) => {
     return (
         <>
-            <p className="text-primary text-center">App Layout</p>
+            <p className="text-center text-primary">App Layout</p>
             <main>{children}</main>
         </>
     );

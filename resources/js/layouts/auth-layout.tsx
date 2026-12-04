@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import type { ReactNode } from 'react';
 
 interface AuthProps {
     children: ReactNode;
@@ -7,7 +7,7 @@ interface AuthProps {
 const AuthLayout = ({ children }: AuthProps) => {
     return (
         <>
-            <p className="text-primary text-center">Auth Layout</p>
+            <p className="text-center text-primary">Auth Layout</p>
             <main>{children}</main>
         </>
     );
