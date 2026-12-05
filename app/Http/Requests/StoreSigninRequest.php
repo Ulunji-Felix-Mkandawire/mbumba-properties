@@ -12,7 +12,7 @@ class StoreSigninRequest extends FormRequest
      */
     public function authorize(): bool
     {
-        return false;
+        return true;
     }
 
     /**
@@ -23,7 +23,8 @@ class StoreSigninRequest extends FormRequest
     public function rules(): array
     {
         return [
-            //
+            'email' => ['required', 'email', 'exists:users,email'],
+            'password' => ['required', 'confirmed']
         ];
     }
 }
