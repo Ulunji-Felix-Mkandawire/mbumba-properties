@@ -2,7 +2,7 @@ import { Link } from "@inertiajs/react";
 import { ReactNode } from "react";
 
 type AnchorLinkProps = {
-    title: string;
+    title?: string;
     path: string;
     children?: ReactNode;
     className?: string;
@@ -10,7 +10,10 @@ type AnchorLinkProps = {
 
 const AnchorLink = ({ title, path, children, className }: AnchorLinkProps) => {
     return (
-        <Link href={route(path)} className={className}>
+        <Link
+            href={route(path)}
+            className={`${className} py-1 px-4 rounded-sm`}
+        >
             {children}
             {title}
         </Link>
