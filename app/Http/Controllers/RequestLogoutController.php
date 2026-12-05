@@ -7,7 +7,8 @@ use Illuminate\Support\Facades\Auth;
 
 class RequestLogoutController extends Controller
 {
-    public function logout(Request $request){
+    public function logout(Request $request)
+    {
         Auth::logout();
 
         $request->session()->invalidate();

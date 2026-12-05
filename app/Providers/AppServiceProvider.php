@@ -26,7 +26,7 @@ class AppServiceProvider extends ServiceProvider
     public function boot(): void
     {
         $this->configureDefaults();
-         Model::preventLazyLoading(! App::isProduction());
+        Model::preventLazyLoading(! App::isProduction());
     }
 
     /**

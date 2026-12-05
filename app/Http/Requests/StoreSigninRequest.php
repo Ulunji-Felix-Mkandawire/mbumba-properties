@@ -24,7 +24,7 @@ class StoreSigninRequest extends FormRequest
     {
         return [
             'email' => ['required', 'email', 'exists:users,email'],
-            'password' => ['required', 'confirmed']
+            'password' => ['required', 'confirmed'],
         ];
     }
 }

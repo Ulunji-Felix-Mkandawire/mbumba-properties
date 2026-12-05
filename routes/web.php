@@ -7,9 +7,8 @@ use Illuminate\Support\Facades\Route;
 
 /**
  * Guest routes
- * 
  */
-Route::middleware(['guest'])->group( function(){
+Route::middleware(['guest'])->group(function () {
     /**
      * Show welcome page
      */
@@ -31,13 +30,11 @@ Route::middleware(['guest'])->group( function(){
 
 /**
  * Auth routes
- * 
  */
-Route::middleware(['auth'])->group(function(){
+Route::middleware(['auth'])->group(function () {
     /**
      * Handle logout request
      */
     Route::post('/logout', [RequestLogoutController::class, 'logout'])->name('logout');
 
 });
-
