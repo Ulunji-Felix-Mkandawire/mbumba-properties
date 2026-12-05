@@ -12,7 +12,7 @@ Route::middleware(['guest'])->group(function () {
     /**
      * Show welcome page
      */
-    Route::inertia('/', 'welcome')->name('welcome');
+    Route::inertia('/', 'guest/welcome')->name('welcome');
 
     /**
      * Show sign up & sign in pages

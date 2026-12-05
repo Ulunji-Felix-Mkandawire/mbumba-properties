@@ -1,4 +1,5 @@
-import type { ReactNode } from 'react';
+import TopNavigation from "@/components/navigation/TopNavigation";
+import type { ReactNode } from "react";
 
 interface AuthProps {
     children: ReactNode;
@@ -7,7 +8,7 @@ interface AuthProps {
 const AuthLayout = ({ children }: AuthProps) => {
     return (
         <>
-            <p className="text-center text-primary">Auth Layout</p>
+            <TopNavigation />
             <main>{children}</main>
         </>
     );
