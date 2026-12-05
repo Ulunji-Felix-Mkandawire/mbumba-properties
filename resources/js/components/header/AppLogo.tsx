@@ -1,4 +1,4 @@
-import AnchorLink from "../links/AnchorLink";
+import AnchorLink from '../links/AnchorLink';
 
 const AppLogo = () => {
     return (

@@ -1,5 +1,5 @@
-import TopNavigation from "@/components/navigation/TopNavigation";
-import type { ReactNode } from "react";
+import TopNavigation from '@/components/navigation/TopNavigation';
+import type { ReactNode } from 'react';
 
 interface AuthProps {
     children: ReactNode;

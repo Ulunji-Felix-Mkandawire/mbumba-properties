@@ -3,7 +3,7 @@ function Welcome() {
         <>
             <div className="h-full">
                 <h2 className="text-center">Welcome</h2>
-                <p className="text-sm text-center">
+                <p className="text-center text-sm">
                     Click Sign up or Sign in to continue
                 </p>
             </div>

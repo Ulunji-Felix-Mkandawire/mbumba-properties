@@ -1,4 +1,4 @@
-import AnchorLink from "../links/AnchorLink";
+import AnchorLink from '../links/AnchorLink';
 
 const Navbar = () => {
     return (
@@ -6,12 +6,12 @@ const Navbar = () => {
             <AnchorLink
                 title="Sign in"
                 path="signin"
-                className="hover:opacity-80 text-secondary-foreground transition-opacity duration-200"
+                className="text-secondary-foreground transition-opacity duration-200 hover:opacity-80"
             />
             <AnchorLink
                 title="Sign up"
                 path="signup"
-                className="bg-foreground hover:opacity-80 transition-opacity duration-200"
+                className="bg-foreground transition-opacity duration-200 hover:opacity-80"
             />
         </nav>
     );
