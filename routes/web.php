@@ -11,15 +11,15 @@ use Illuminate\Support\Facades\Route;
  */
 Route::middleware(['guest'])->group( function(){
     /**
-     * Show sign up & sign in pages
-     */
-    Route::inertia('/signup', 'auth/signup')->name('signup');
-    Route::inertia('/signin', 'auth/signin')->name('signin');
-
-    /**
      * Show welcome page
      */
     Route::inertia('/', 'welcome')->name('welcome');
+
+    /**
+     * Show sign up & sign in pages
+     */
+    Route::get('/signup', [RequestSignupController::class, 'show'])->name('signup');
+    Route::get('/signin', [RequestSigninController::class, 'show'])->name('signin');
 
     /**
      * Handle sign up $ sign in requests
