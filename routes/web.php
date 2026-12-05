@@ -1,17 +1,14 @@
 <?php
 
+use App\Http\Controllers\RequestLogoutController;
 use App\Http\Controllers\RequestSigninController;
 use App\Http\Controllers\RequestSignupController;
 use Illuminate\Support\Facades\Route;
-use Inertia\Inertia;
-
-Route::inertia('/', 'welcome')->name('home');
 
 /**
  * Guest routes
  * 
  */
-
 Route::middleware(['guest'])->group( function(){
     /**
      * Show sign up & sign in pages
@@ -36,4 +33,10 @@ Route::middleware(['guest'])->group( function(){
  * Auth routes
  * 
  */
+Route::middleware(['auth'])->group(function(){
+    /**
+     * Handle logout request
+     */
+    Route::post('/logout', [RequestLogoutController::class, 'logout'])->name('logout');
 
+});
