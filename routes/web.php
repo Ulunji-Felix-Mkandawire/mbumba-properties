@@ -40,3 +40,4 @@ Route::middleware(['auth'])->group(function(){
     Route::post('/logout', [RequestLogoutController::class, 'logout'])->name('logout');
 
 });
+
