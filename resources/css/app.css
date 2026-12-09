@@ -1,6 +1,6 @@
-@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap");
 
-@import 'tailwindcss';
+@import "tailwindcss";
 
 @source '../views';
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
@@ -8,11 +8,18 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-    --font-sans: 'Instrument Sans', sans-serif;
+    --font-sans: "Instrument Sans", sans-serif;
     /* Light theme default colors */
-    /* Core Surfaces & Text */
+    /* Core Surfaces & Text (Light Theme Default) */
     --color-background: #f2f2f5;
     --color-foreground: #0e0e10;
+    --color-text-primary: #0e0e10;
+    --color-text-secondary: #3f3f46;
+    --color-text-muted: #52525b;
+    --color-text-subtle: #71717a;
+    --color-text-disabled: #a1a1aa;
+    --color-text-inverse: #f2f2f5;
+    --color-text-accent: #dc2626;
     --color-muted-foreground: #52525b;
 
     --color-card: #ffffff;
@@ -31,11 +38,24 @@
     --color-secondary-foreground: #0e0e10;
     --color-muted: #e8e8ee;
 
-    /* Borders, Inputs & Focus Rings */
+    /* Borders & Focus Rings */
     --color-border: #d4d4dc;
-    --color-input: #ffffff;
-    --color-input-border: #c7c7d1;
     --color-ring: #dc2626;
+
+    /* Form Input Tokens (Light Theme) */
+    --color-input: #ffffff;
+    --color-input-hover: #fafafa;
+    --color-input-focus: #ffffff;
+    --color-input-disabled: #e8e8ee;
+    --color-input-border: #c7c7d1;
+    --color-input-border-hover: #a1a1aa;
+    --color-input-border-focus: #dc2626;
+    --color-input-border-invalid: #b91c1c;
+    --color-input-text: #0e0e10;
+    --color-input-placeholder: #71717a;
+    --color-input-label: #27272a;
+    --color-input-helper: #52525b;
+    --color-input-error: #b91c1c;
 
     /* Chat Tokens */
     --color-chat-outgoing: #dc2626;
@@ -70,8 +90,15 @@
 
 .dark {
     /* Core Surfaces & Text (Dark Theme) */
-    ---color-background: #0e0e10;
+    --color-background: #0e0e10;
     --color-foreground: #f2f2f5;
+    --color-text-primary: #f2f2f5;
+    --color-text-secondary: #d4d4d8;
+    --color-text-muted: #a1a1aa;
+    --color-text-subtle: #71717a;
+    --color-text-disabled: #52525b;
+    --color-text-inverse: #0e0e10;
+    --color-text-accent: #ef4444;
     --color-muted-foreground: #a1a1aa;
 
     --color-card: #16161a;
@@ -90,11 +117,24 @@
     --color-secondary-foreground: #f2f2f5;
     --color-muted: #18181d;
 
-    /* Borders, Inputs & Focus Rings */
+    /* Borders & Focus Rings */
     --color-border: #27272e;
-    --color-input: #141418;
-    --color-input-border: #2e2e37;
     --color-ring: #ef4444;
+
+    /* Form Input Tokens (Dark Theme) */
+    --color-input: #141418;
+    --color-input-hover: #18181d;
+    --color-input-focus: #19191f;
+    --color-input-disabled: #121215;
+    --color-input-border: #2e2e37;
+    --color-input-border-hover: #3f3f4a;
+    --color-input-border-focus: #ef4444;
+    --color-input-border-invalid: #f87171;
+    --color-input-text: #f2f2f5;
+    --color-input-placeholder: #71717a;
+    --color-input-label: #e4e4e7;
+    --color-input-helper: #a1a1aa;
+    --color-input-error: #f87171;
 
     /* Chat Tokens */
     --color-chat-outgoing: #b91c1c;
@@ -128,6 +168,7 @@
 }
 
 html,
-body {
+body,
+#root {
     height: 100%;
 }
