@@ -26,8 +26,10 @@ const FormInput = ({
     // set error id to the value from input id and post fix string error
     const errorId = `${inputId}-error`;
     return (
-        <div>
-            <label htmlFor={inputId}>{label}</label>
+        <div className="flex flex-col gap-y-1 my-5">
+            <label htmlFor={inputId} className="block font-medium text-sm">
+                {label}
+            </label>
 
             <input
                 id={inputId}
@@ -35,7 +37,7 @@ const FormInput = ({
                 type={type}
                 value={value}
                 onChange={(e) => onChange(e.target.value)}
-                className={className}
+                className={`${className} p-2 border border-muted-foreground rounded-md outline-0 w-full text-sm`}
                 {...rest}
             />
 
