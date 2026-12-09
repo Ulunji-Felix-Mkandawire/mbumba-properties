@@ -1,4 +1,5 @@
-import AnchorLink from '../links/AnchorLink';
+import AnchorLink from "../links/AnchorLink";
+import AppTheme from "./AppTheme";
 
 const Navbar = () => {
     return (
@@ -6,13 +7,14 @@ const Navbar = () => {
             <AnchorLink
                 title="Sign in"
                 path="signin"
-                className="text-secondary-foreground transition-opacity duration-200 hover:opacity-80"
+                className="hover:opacity-80 text-secondary-foreground transition-opacity duration-200"
             />
             <AnchorLink
                 title="Sign up"
                 path="signup"
-                className="bg-foreground transition-opacity duration-200 hover:opacity-80"
+                className="bg-foreground dark:bg-transparent hover:opacity-80 dark:border dark:border-foreground transition-opacity duration-200"
             />
+            <AppTheme />
         </nav>
     );
 };
