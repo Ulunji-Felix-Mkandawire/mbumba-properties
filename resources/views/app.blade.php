@@ -16,7 +16,7 @@
             <title>{{ config('app.name', 'Laravel') }}</title>
         </x-inertia::head>
     </head>
-    <body class="bg-background dark:bg-background">
+    <body class="bg-background text-text-primary">
         <x-inertia::app />
     </body>
 </html>

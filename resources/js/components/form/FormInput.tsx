@@ -27,7 +27,10 @@ const FormInput = ({
     const errorId = `${inputId}-error`;
     return (
         <div className="flex flex-col gap-y-1 my-5">
-            <label htmlFor={inputId} className="block font-medium text-sm">
+            <label
+                htmlFor={inputId}
+                className="block font-medium text-text-primary text-sm"
+            >
                 {label}
             </label>
 
@@ -37,12 +40,16 @@ const FormInput = ({
                 type={type}
                 value={value}
                 onChange={(e) => onChange(e.target.value)}
-                className={`${className} p-2 border border-muted-foreground rounded-md outline-0 w-full text-sm`}
+                className={`${className} p-2 border border-border rounded-md outline-0 w-full text-sm text-text-primary`}
                 {...rest}
             />
 
             {error && (
-                <p id={errorId} role="alert">
+                <p
+                    id={errorId}
+                    role="alert"
+                    className="text-destructive text-xs"
+                >
                     {error}
                 </p>
             )}

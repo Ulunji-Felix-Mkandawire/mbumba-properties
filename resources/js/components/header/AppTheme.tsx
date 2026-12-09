@@ -25,7 +25,7 @@ const AppTheme = () => {
 
     return (
         <>
-            <button className="cursor-pointer" onClick={switchTheme}>
+            <button className="ml-5 cursor-pointer" onClick={switchTheme}>
                 {theme === "light" ? (
                     <MdDarkMode color="#000" size={20} />
                 ) : (

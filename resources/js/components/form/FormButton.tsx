@@ -19,7 +19,7 @@ const FormButton = ({
             <button
                 type={type}
                 disabled={disabled}
-                className={`${className} w-full text-center py-2 rounded-lg font-medium bg-primary-foreground text-accent-foreground`}
+                className={`${className} w-full text-center py-2 rounded-lg font-medium bg-foreground text-white dark:text-black cursor-pointer`}
                 {...rest}
             >
                 {title}

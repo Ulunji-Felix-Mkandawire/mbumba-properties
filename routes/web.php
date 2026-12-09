@@ -23,7 +23,7 @@ Route::middleware(['guest'])->group(function () {
     /**
      * Handle sign up $ sign in requests
      */
-    Route::post('/singup', [RequestSignupController::class, 'signup'])->name('signup');
+    Route::post('/signup', [RequestSignupController::class, 'signup'])->name('signup');
     Route::post('/signin', [RequestSigninController::class, 'signin'])->name('signin');
 
 });
